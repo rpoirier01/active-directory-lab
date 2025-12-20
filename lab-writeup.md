@@ -43,7 +43,7 @@ to a group, but GPOs must be attached to either Computers or Users. (ChatGPT hel
 some help from ChatGPT. I then added Jane Smith to this OU, and restarted the Windows 10 instance. When I logged in, I found Jane Smith was not able to open the Control Panel:  
 <img width="538" height="125" alt="Error message showing: 'This operation has been cancelled due to restrictions in effect on this computer.'" src="https://github.com/user-attachments/assets/89db21f5-16cc-4ac5-a1b5-3248a67d9240" />  
 From there, I moved on to creating a Group Policy Object that removed more administrative tools. I added the “Remove Add or Remove Programs”, “Hide Windows Marketplace” and “Remove Task Manager” (from the Ctrl+Alt+Delete options). 
-I created a new OU called RestrictedLabUsers and made a user named Julian Baker who I put in this OU. I then logged in as Julian Baker to test the rule, and found that this user could not open Task Manager from the Ctrl+Alt+Delete menu:
+I created a new OU called RestrictedLabUsers and made a user named Julian Baker who I put in this OU. I then logged in as Julian Baker to test the rule, and found that this user could not open Task Manager from the Ctrl+Alt+Delete menu:  
 <img width="235" height="273" alt="Screenshot showing the Ctrl+Alt+Delete menu consisting of Lock, Switch user, Sign out and Change a password. Task Manager is not an option" src="https://github.com/user-attachments/assets/533431b8-0987-469d-9f32-13cab2775cb4" />  
 
 Initially, I had thought that the user still had access to “Add or Remove Programs” but upon reflection, I am unsure. The policy may have been for older versions of Windows, or it may have successfully worked.  
